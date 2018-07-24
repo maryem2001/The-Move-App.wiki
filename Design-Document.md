@@ -13,8 +13,8 @@ A user opens the app to see a view of a map with areas highlighted in red, which
 - individual event info (location, time, type, special instructions)
 ​
 ## Views
-[What custom views do we need to create? Include pictures of your prototypes/sketches!]
-​
+
+![](file:///Users/MaryemAli/Downloads/IMG_1634.JPG)
 ## Controllers
 - Map (shows what popular areas are nearby)
 - Check-In (create new post and submit to area info)
